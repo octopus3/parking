@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>停车模拟器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas" width="800" height="600"></canvas>
+        <div id="ui-overlay">
+            <div id="menu-screen" class="screen active">
+                <h1>停车模拟器</h1>
+                <p class="subtitle">掌握泊车技巧，成为停车达人</p>
+                <button id="btn-start">开始游戏</button>
+                <button id="btn-sandbox" class="btn-secondary">沙盒模式</button>
+            </div>
+            <div id="level-screen" class="screen">
+                <h2>选择关卡</h2>
+                <div id="level-list"></div>
+                <button id="btn-back-menu" class="btn-secondary">返回</button>
+            </div>
+            <div id="hud" class="screen">
+                <div class="hud-top">
+                    <span id="hud-level"></span>
+                    <span id="hud-time">00:00</span>
+                    <span id="hud-gear">D</span>
+                </div>
+                <div class="hud-bottom">
+                    <span id="hud-collisions">碰撞: 0</span>
+                    <span id="hud-shifts">换挡: 0</span>
+                </div>
+                <button id="btn-pause">⏸</button>
+            </div>
+            <div id="pause-screen" class="screen">
+                <h2>暂停</h2>
+                <button id="btn-resume">继续</button>
+                <button id="btn-quit" class="btn-secondary">退出</button>
+            </div>
+            <div id="result-screen" class="screen">
+                <h2 id="result-title"></h2>
+                <div id="result-stars"></div>
+                <div id="result-stats"></div>
+                <button id="btn-retry">重试</button>
+                <button id="btn-next">下一关</button>
+                <button id="btn-back-levels" class="btn-secondary">关卡选择</button>
+            </div>
+        </div>
+        <div id="touch-controls">
+            <div id="touch-left">
+                <button class="touch-btn" data-action="steer-left">◀</button>
+            </div>
+            <div id="touch-right">
+                <button class="touch-btn" data-action="steer-right">▶</button>
+            </div>
+            <div id="touch-pedals">
+                <button class="touch-btn" data-action="throttle">▲</button>
+                <button class="touch-btn" data-action="brake">▼</button>
+                <button class="touch-btn small" data-action="gear">换挡</button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

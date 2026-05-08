@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx -y http-server -p 8080 -c-1 --silent)",
+      "Bash(npx -y http-server -p 8080 -c-1)",
+      "Bash(npx -y http-server -p 8081 -c-1)"
+    ]
+  }
+}
